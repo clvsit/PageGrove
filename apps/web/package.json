@@ -1,0 +1,29 @@
+{
+  "name": "@pagegrove/web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "typecheck": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "@pagegrove/contracts": "workspace:*",
+    "@tanstack/vue-query": "^5.108.7",
+    "@tiptap/pm": "^3.35.2",
+    "@tiptap/starter-kit": "^3.35.2",
+    "@tiptap/vue-3": "^3.35.2",
+    "pinia": "^3.0.3",
+    "vue": "^3.5.47",
+    "vue-router": "^4.6.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.0",
+    "@vitejs/plugin-vue": "^6.1.1",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.2",
+    "vue-tsc": "^3.4.1"
+  }
+}
