@@ -12,6 +12,7 @@ export function configureApp(app: INestApplication, webOrigin: string) {
       'x-request-id',
       incoming && /^[\w-]{1,80}$/.test(incoming) ? incoming : randomUUID(),
     );
+    response.setHeader('Cache-Control', 'no-store');
     next();
   });
   app.use(helmet());

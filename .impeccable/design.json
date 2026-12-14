@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-12T08:38:06.121Z",
+  "title": "Design System: PageGrove",
+  "extensions": {
+    "colorMeta": {
+      "action-green": {
+        "role": "primary",
+        "canonical": "#28664c"
+      },
+      "body-text": {
+        "role": "neutral",
+        "canonical": "#263b32"
+      },
+      "canvas": {
+        "role": "neutral",
+        "canonical": "#fbfcf8"
+      },
+      "surface": {
+        "role": "neutral",
+        "canonical": "#fff"
+      },
+      "sidebar": {
+        "role": "neutral",
+        "canonical": "#f0f3ec"
+      },
+      "brand-green": {
+        "role": "primary",
+        "canonical": "#254b35"
+      },
+      "secondary-text": {
+        "role": "neutral",
+        "canonical": "#345646"
+      },
+      "secondary-border": {
+        "role": "neutral",
+        "canonical": "#ccd8cf"
+      },
+      "input-border": {
+        "role": "neutral",
+        "canonical": "#a4b49f"
+      },
+      "divider": {
+        "role": "neutral",
+        "canonical": "#dce5d5"
+      },
+      "navigation-active": {
+        "role": "state",
+        "canonical": "#dfe8d8"
+      },
+      "button-pressed": {
+        "role": "state",
+        "canonical": "#dcebdd"
+      },
+      "muted-text": {
+        "role": "neutral",
+        "canonical": "#687665"
+      },
+      "lead-text": {
+        "role": "neutral",
+        "canonical": "#627365"
+      },
+      "field-invalid": {
+        "role": "feedback",
+        "canonical": "#a03629"
+      },
+      "error-text": {
+        "role": "feedback",
+        "canonical": "#9c3024"
+      },
+      "success-text": {
+        "role": "feedback",
+        "canonical": "#246044"
+      },
+      "notice-text": {
+        "role": "feedback",
+        "canonical": "#765723"
+      },
+      "notice-background": {
+        "role": "feedback",
+        "canonical": "#fcf3df"
+      },
+      "notice-border": {
+        "role": "feedback",
+        "canonical": "#e8dbb7"
+      },
+      "focus-outline": {
+        "role": "state",
+        "canonical": "#a16d32"
+      },
+      "selection-background": {
+        "role": "state",
+        "canonical": "#d2e4cb"
+      },
+      "selection-text": {
+        "role": "state",
+        "canonical": "#1c3d29"
+      }
+    },
+    "typographyMeta": {
+      "body": {
+        "purpose": "全局正文与继承字体的控件。"
+      },
+      "page-heading": {
+        "purpose": "常规页面主标题。"
+      },
+      "auth-heading": {
+        "purpose": "登录与连接错误页主标题。"
+      },
+      "section-heading": {
+        "purpose": "设置、账号创建和列表分区标题。"
+      },
+      "brand": {
+        "purpose": "PageGrove 品牌字样。"
+      },
+      "field-label": {
+        "purpose": "字段与工作空间选择标签。"
+      },
+      "feedback": {
+        "purpose": "错误、成功和提示正文。"
+      },
+      "muted": {
+        "purpose": "辅助说明。"
+      },
+      "eyebrow": {
+        "purpose": "编辑器预览眉题。"
+      }
+    },
+    "breakpoints": [
+      {
+        "name": "accounts-stack",
+        "value": "1050px"
+      },
+      {
+        "name": "shell-stack",
+        "value": "720px"
+      }
+    ],
+    "focus": {
+      "selector": ":focus-visible",
+      "outline": "3px solid #a16d32",
+      "outlineOffset": "3px"
+    },
+    "interaction": {
+      "buttonHoverFilter": "brightness(0.94)",
+      "buttonDisabledOpacity": 0.5,
+      "buttonDisabledCursor": "default",
+      "selectionBackground": "#d2e4cb",
+      "selectionColor": "#1c3d29"
+    },
+    "sourceFiles": [
+      "apps/web/src/styles.css",
+      "apps/web/src/App.vue",
+      "apps/web/src/views/LoginView.vue",
+      "apps/web/src/views/HomeView.vue",
+      "apps/web/src/views/AccountsView.vue",
+      "apps/web/src/views/ConnectionErrorView.vue",
+      "apps/web/src/views/ForbiddenView.vue",
+      "apps/web/src/views/NotFoundView.vue",
+      "apps/web/src/views/PlaygroundView.vue"
+    ],
+    "evidence": {
+      "mode": "scan",
+      "qualitativeDirection": "omitted-unconfirmed",
+      "tonalRamps": "omitted-no-existing-project-scale",
+      "shadows": "none-declared",
+      "motion": "none-declared",
+      "previewContent": "组件片段仅为样式示例；截图中的账号与空间均为测试数据。"
+    }
+  },
+  "components": [
+    {
+      "name": "Primary button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "提交、保存和连接等主要动作。",
+      "html": "<button class=\"ds-btn\" type=\"button\">保存名称</button>",
+      "css": ".ds-btn{font-family:Inter,'Segoe UI','Microsoft YaHei',sans-serif;line-height:1.7;cursor:pointer;border:1px solid #28664c;border-radius:7px;padding:7px 13px;background:#28664c;color:white;text-decoration:none;display:inline-block;}.ds-btn:not(:disabled):hover{filter:brightness(0.94)}.ds-btn:disabled{cursor:default;opacity:0.5}.ds-btn:focus-visible{outline:3px solid #a16d32;outline-offset:3px;}.ds-btn:active{background:#28664c}.ds-btn[aria-pressed='true']{background:#dcebdd}"
+    },
+    {
+      "name": "Secondary button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "重试、导航收起、退出和分页等次要动作。",
+      "html": "<button class=\"ds-btn ds-secondary\" type=\"button\">重新加载</button>",
+      "css": ".ds-btn{font-family:Inter,'Segoe UI','Microsoft YaHei',sans-serif;line-height:1.7;cursor:pointer;border:1px solid #28664c;border-radius:7px;padding:7px 13px;background:#28664c;color:white;text-decoration:none;display:inline-block;}.ds-btn.ds-secondary{background:transparent;color:#345646;border-color:#ccd8cf}.ds-btn:not(:disabled):hover{filter:brightness(0.94)}.ds-btn:disabled{cursor:default;opacity:0.5}.ds-btn:focus-visible{outline:3px solid #a16d32;outline-offset:3px;}.ds-btn.ds-secondary:active{background:transparent}"
+    },
+    {
+      "name": "Labeled input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "带标签与可选关联错误文字的文本字段。",
+      "html": "<div class=\"ds-field\"><label class=\"ds-label\" for=\"ds-email\">邮箱</label><input class=\"ds-input\" id=\"ds-email\" type=\"email\" autocomplete=\"off\" aria-invalid=\"true\" aria-describedby=\"ds-email-error\"><span class=\"ds-field-error\" id=\"ds-email-error\">请输入有效邮箱</span></div>",
+      "css": ".ds-field{font-family:Inter,'Segoe UI','Microsoft YaHei',sans-serif;line-height:1.7;display:grid;gap:7px;min-width:0}.ds-label{font-size:14px;font-weight:600;color:#263b32}.ds-input{font-family:Inter,'Segoe UI','Microsoft YaHei',sans-serif;line-height:1.7;box-sizing:border-box;width:100%;min-width:0;padding:10px 12px;color:#263b32;background:#fff;border:1px solid #a4b49f;border-radius:7px;caret-color:#28664c;}.ds-input:hover,.ds-input:active{background:#fff}.ds-input[aria-invalid='true']{border-color:#a03629}.ds-field-error{color:#9c3024;font-size:14px;overflow-wrap:anywhere}.ds-input:focus-visible{outline:3px solid #a16d32;outline-offset:3px;}"
+    },
+    {
+      "name": "Workspace select",
+      "kind": "input",
+      "refersTo": "select",
+      "description": "侧栏工作空间选择；同一基础样式也用于站点角色。",
+      "html": "<div class=\"ds-picker\"><label class=\"ds-label\" for=\"ds-workspace\">工作空间</label><select class=\"ds-select\" id=\"ds-workspace\"><option>示例工作空间</option></select></div>",
+      "css": ".ds-picker{font-family:Inter,'Segoe UI','Microsoft YaHei',sans-serif;line-height:1.7;display:grid;gap:8px;min-width:0}.ds-label{font-size:14px;font-weight:600;color:#263b32}.ds-select{font-family:Inter,'Segoe UI','Microsoft YaHei',sans-serif;line-height:1.7;box-sizing:border-box;width:100%;min-width:0;padding:10px 12px;color:#263b32;background:#fff;border:1px solid #a4b49f;border-radius:7px;caret-color:#28664c;}.ds-select:hover,.ds-select:active{background:#fff}.ds-select:focus-visible{outline:3px solid #a16d32;outline-offset:3px;}"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "navigation-link",
+      "description": "选中的导航项使用现有浅绿色背景。",
+      "html": "<nav class=\"ds-nav\" aria-label=\"主导航示例\"><a class=\"ds-link ds-active\" href=\"#workspace\" aria-current=\"page\">工作台</a><a class=\"ds-link\" href=\"#editor\">编辑器预览</a><a class=\"ds-link\" href=\"#accounts\">账号管理</a></nav>",
+      "css": ".ds-nav{font-family:Inter,'Segoe UI','Microsoft YaHei',sans-serif;line-height:1.7;display:grid;gap:8px;margin-top:36px}.ds-link{padding:8px 12px;text-decoration:none;border-radius:6px;color:#28664c;text-underline-offset:4px}.ds-link.ds-active{background:#dfe8d8}.ds-link:hover,.ds-link:active{color:#28664c}.ds-link:focus-visible{outline:3px solid #a16d32;outline-offset:3px;}@media(max-width:720px){.ds-nav{display:flex;margin-top:14px}}"
+    },
+    {
+      "name": "Notice",
+      "kind": "custom",
+      "refersTo": "notice",
+      "description": "会话失效、角色说明和编辑器预览的文字提示。",
+      "html": "<p class=\"ds-notice\" role=\"status\">登录已失效，请重新登录。</p>",
+      "css": ".ds-notice{font-family:Inter,'Segoe UI','Microsoft YaHei',sans-serif;line-height:1.7;box-sizing:border-box;color:#765723;background:#fcf3df;border:1px solid #e8dbb7;padding:12px 16px;border-radius:8px;font-size:14px}"
+    },
+    {
+      "name": "Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "已有基础卡片样式；M1 表单与列表采用页面分区。",
+      "html": "<section class=\"ds-card\"><h2 class=\"ds-card-title\">分区标题</h2><p>卡片样式示例。</p></section>",
+      "css": ".ds-card{font-family:Inter,'Segoe UI','Microsoft YaHei',sans-serif;line-height:1.7;box-sizing:border-box;color:#263b32;background:#fff;padding:24px;border:1px solid #dce5d5;border-radius:12px}.ds-card-title{margin-top:0;font-size:18px;font-weight:600}"
+    },
+    {
+      "name": "Account table",
+      "kind": "custom",
+      "description": "用户姓名与邮箱纵向排列，站点角色独立一列。",
+      "html": "<div class=\"ds-table-scroll\"><table class=\"ds-table\"><caption class=\"ds-caption\">示例账号数据</caption><thead><tr><th scope=\"col\">用户</th><th scope=\"col\">站点角色</th></tr></thead><tbody><tr><td><strong>示例用户</strong><span class=\"ds-email\">example@example.test</span></td><td>普通用户</td></tr></tbody></table></div>",
+      "css": ".ds-table-scroll{overflow-x:auto}.ds-table{font-family:Inter,'Segoe UI','Microsoft YaHei',sans-serif;line-height:1.7;color:#263b32;width:100%;border-collapse:collapse;font-size:14px}.ds-table th{text-align:left;font-size:13px;color:#54654f}.ds-table td,.ds-table th{padding:14px 10px;border-bottom:1px solid #dce5d5;vertical-align:top}.ds-table td:first-child,.ds-table th:first-child{padding-left:0}.ds-email{display:block;color:#596955;font-size:13px;overflow-wrap:anywhere}.ds-caption{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}"
+    },
+    {
+      "name": "Editor preview",
+      "kind": "custom",
+      "refersTo": "editor",
+      "description": "带可换行工具栏与白色正文区域的编辑器外框。",
+      "html": "<section class=\"ds-editor\"><div class=\"ds-toolbar\" role=\"group\" aria-label=\"文字格式\"><button class=\"ds-btn ds-secondary\" type=\"button\" aria-pressed=\"true\">加粗</button><button class=\"ds-btn ds-secondary\" type=\"button\" aria-pressed=\"false\">标题</button></div><div class=\"ds-content\" contenteditable=\"true\" role=\"textbox\" aria-multiline=\"true\" aria-label=\"文档正文示例\">示例内容</div></section>",
+      "css": ".ds-editor{font-family:Inter,'Segoe UI','Microsoft YaHei',sans-serif;line-height:1.7;color:#263b32;margin-top:28px;background:#fff;border:1px solid #dce5d5;border-radius:10px;overflow:hidden}.ds-toolbar{display:flex;flex-wrap:wrap;gap:8px;padding:12px;border-bottom:1px solid #e7ebe1}.ds-btn{font-family:Inter,'Segoe UI','Microsoft YaHei',sans-serif;line-height:1.7;cursor:pointer;border:1px solid #28664c;border-radius:7px;padding:7px 13px;background:#28664c;color:white;text-decoration:none;display:inline-block;}.ds-btn.ds-secondary{background:transparent;color:#345646;border-color:#ccd8cf}.ds-btn:not(:disabled):hover{filter:brightness(0.94)}.ds-btn:disabled{cursor:default;opacity:0.5}.ds-btn:focus-visible{outline:3px solid #a16d32;outline-offset:3px;}.ds-btn.ds-secondary:active{background:transparent}.ds-btn[aria-pressed='true']{background:#dcebdd}.ds-content{box-sizing:border-box;padding:24px;min-height:340px;overflow-wrap:anywhere;caret-color:#28664c}.ds-content:focus-visible{outline:3px solid #a16d32;outline-offset:3px;}"
+    }
+  ],
+  "narrative": {
+    "overview": "本记录从现有 Vue 模板和全局 CSS 提取，覆盖应用外壳、登录、工作空间、账号管理、错误页面及编辑器预览。M1 沿用现有浅色页面、绿色操作控件、左侧导航和表单结构。\n\n主要事实来源为 `apps/web/src/styles.css`、`apps/web/src/App.vue` 和 `apps/web/src/views/*.vue`；范围依据 `PRODUCT.md` 与 `.impeccable/surfaces/auth.md`。审阅截图中的账号、空间和邮箱均为测试数据，不代表生产内容。未确认的品牌隐喻、审美偏好及颜色命名主张不在本记录中。",
+    "dos": [
+      "Do 复用全局字体栈、`action-green` 操作色和 `canvas` 页面底色。",
+      "Do 保留 3px、偏移 3px 的 `focus-outline` 键盘焦点轮廓。",
+      "Do 在 1050px 与 720px 断点沿用已有列堆叠与内边距变化。",
+      "Do 将错误文字放在相应字段或操作附近，并保留重试、禁用与加载文字。"
+    ],
+    "donts": [
+      "Don't 用固定内容区宽度替换现有 `min(..., 100%)` 与 `minmax(0, 1fr)` 布局。",
+      "Don't 为现有表面加入来源中不存在的阴影或动画 token。",
+      "Don't 把审阅截图中的测试账号、邮箱和空间名写成生产内容。"
+    ]
+  }
+}

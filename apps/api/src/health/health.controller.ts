@@ -1,7 +1,9 @@
 import { Controller, Get, Inject, ServiceUnavailableException } from '@nestjs/common';
 import type { HealthResponse } from '@pagegrove/contracts';
 import { DatabaseService } from '../database/database.service';
+import { Public } from '../auth/auth.metadata';
 
+@Public()
 @Controller('health')
 export class HealthController {
   constructor(@Inject(DatabaseService) private readonly database: DatabaseService) {}

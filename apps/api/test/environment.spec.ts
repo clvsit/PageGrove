@@ -16,6 +16,9 @@ describe('environment validation', () => {
     { DATABASE_URL: 'postgresql://user:secret@localhost/db', API_PORT: '0' },
     { DATABASE_URL: 'postgresql://user:secret@localhost/db', API_PORT: '65536' },
     { DATABASE_URL: 'postgresql://user:secret@localhost/db', NODE_ENV: 'typo' },
+    { DATABASE_URL: 'postgresql://user:secret@localhost/db', SESSION_TTL_HOURS: '0' },
+    { DATABASE_URL: 'postgresql://user:secret@localhost/db', SESSION_TTL_HOURS: '721' },
+    { DATABASE_URL: 'postgresql://user:secret@localhost/db', NODE_ENV: 'production' },
     {
       DATABASE_URL: 'postgresql://user:secret@localhost/db',
       WEB_ORIGIN: 'https://example.com/path',

@@ -7,6 +7,14 @@ export default defineConfig(({ mode }) => {
   const environment = loadEnv(mode, envDir, '');
   return {
     plugins: [vue()],
+    build: {
+      rollupOptions: {
+        input: {
+          index: fileURLToPath(new URL('./index.html', import.meta.url)),
+          personal: fileURLToPath(new URL('./personal.html', import.meta.url)),
+        },
+      },
+    },
     envDir,
     // Only VITE_* variables are exposed to client code. DATABASE_URL stays private.
     server: {

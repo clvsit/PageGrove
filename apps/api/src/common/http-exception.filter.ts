@@ -19,6 +19,12 @@ export class HttpExceptionFilter implements ExceptionFilter {
     const status =
       exception instanceof HttpException ? exception.getStatus() : HttpStatus.INTERNAL_SERVER_ERROR;
     const requestId = response.getHeader('x-request-id');
+    if (status === 429) response.setHeader('Retry-After', '900');
+    const detail = exception instanceof HttpException ? exception.getResponse() : null;
+    const application =
+      detail && typeof detail === 'object' && 'code' in detail && typeof detail.code === 'string'
+        ? detail
+        : null;
     if (status >= 500) {
       // Avoid logging SQL, connection strings, or request bodies.
       this.logger.error(
@@ -28,17 +34,21 @@ export class HttpExceptionFilter implements ExceptionFilter {
     response.status(status).json({
       error: {
         code:
-          status === 503
+          application?.code ??
+          (status === 503
             ? 'SERVICE_UNAVAILABLE'
             : status === 500
               ? 'INTERNAL_ERROR'
-              : `HTTP_${status}`,
+              : `HTTP_${status}`),
         message:
           status === 500
             ? 'Internal server error'
             : exception instanceof HttpException
               ? exception.message
               : 'Request failed',
+        ...(application && 'fieldErrors' in application
+          ? { fieldErrors: application.fieldErrors }
+          : {}),
       },
       requestId,
     });
